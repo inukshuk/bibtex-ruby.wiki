@@ -3,4 +3,4 @@ BibTeX-Ruby is the Rubyist's swiss-army-knife for all things BibTeX. It includes
 h2. Contents
 
 * "The BibTeX Format":https://github.com/inukshuk/bibtex-ruby/wiki/The-BibTeX-Format
-
+* "Projects Using BibTeX-Ruby":https://github.com/inukshuk/bibtex-ruby/wiki/Projects-Using-BibTeX-Ruby
