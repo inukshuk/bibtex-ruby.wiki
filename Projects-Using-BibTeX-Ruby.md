@@ -5,3 +5,4 @@ A list of projects using BibTeX-Ruby. Add yours!
 * [nesta-plugin-maldini](https://github.com/etc/nesta-plugin-maldini) - a [Nesta](http://nestacms.com/) plugin for generating citations and reference lists.
 * [rcite](https://github.com/JLimperg/rcite) – generates citations and bibliography entries from BibTeX files according to user-created styles, similar to BibTeX and BibLaTex.
 * [researchr](http://reganmian.net/wiki/researchr:start) - workflow system for academics which uses bibtex and citeproc to create "glue scripts" between BibDesk, Skim, and DokuWiki in Chrome.
+* [ScienceCard](http://sciencecard.org) - a web service that collects all scientific articles published by an author and displays their aggregate article-level metrics.
