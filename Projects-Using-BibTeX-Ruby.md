@@ -10,3 +10,4 @@ A list of projects using BibTeX-Ruby. Add yours!
 * [researchr](http://reganmian.net/wiki/researchr:start) - workflow system for academics which uses bibtex and citeproc to create "glue scripts" between BibDesk, Skim, and DokuWiki in Chrome.
 * [ScienceCard](http://sciencecard.org) - a web service that collects all scientific articles published by an author and displays their aggregate article-level metrics.
 * [Librario](http://www.librario.de) - a library software for consulting engineers (civil engineers etc.) uses  BibTeX-Ruby to allow the user to export single publications or the search results as a whole to BibTeX. Another feature used is `BibTeX::NameParser`, as it is an easy way to parse author names - not only in the BibTeX file
+* [PCE Literature](http://pce-literature.org) — an online bibliography
