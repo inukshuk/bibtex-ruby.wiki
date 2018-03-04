@@ -12,4 +12,5 @@ A list of projects using BibTeX-Ruby. Add yours!
 * [researchr](http://reganmian.net/wiki/researchr:start) - workflow system for academics which uses bibtex and citeproc to create "glue scripts" between BibDesk, Skim, and DokuWiki in Chrome.
 * [ScienceCard](http://sciencecard.org) - a web service that collects all scientific articles published by an author and displays their aggregate article-level metrics.
 * [TaxonWorks](https://github.com/SpeciesFileGroup/taxonworks) - A biological taxonomy workbench with web-based source management, among other things.
+* [Buhos](https://github.com/clbustos/buhos) - Web based platform to manage the complete process of a systematic literature reviews. 
 
